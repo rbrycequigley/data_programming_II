@@ -1,0 +1,57 @@
+# R. Bryce Quigley
+(208) 890-0039  rbrycequigley03@gmail.com
+Education: Brigham Young University-Idaho  | Computer Science major                                  Graduating April 2028
+Concentrating in Databases and AI development
+3.68 GPA
+
+## Technical Skills
+### Programming: 
+Python,  MySQL, C#
+### Database Development: 
+Relational database design, schema design, data processing
+### Tools: 
+MySQL Workbench, VSCode, AGENTS.md files, Excel
+### Currently Learning: 
+Java, JavaScript, TypeScript, Git, GitHub, ReactNative
+
+## Courses
+Parallelism & Concurrency, Applied Programming, Programming with Classes, SQL
+### Planning on Taking: 
+Programming with Data Structures
+
+# Projects
+## Rexburg Service Bounty Board | Team Project:
+Developed core backend structure and business-layer workflows for an application connecting users with local service opportunities.
+Created AGENTS.md files to guide AI-assisted development and maintain project-specific instructions.
+## Subnautica UI Plug in | Personal Project: 
+Developed a crafting utility that processes user requests and coordinates multi-step in-game crafting recipes.
+Leveraged AI-assisted development to architect backend structures, optimize workflows, and accelerate development cycles.
+## Meal Planning Database | Team Project: 
+Engineered a Python data-processing pipeline to clean, validate, and structure raw web-crawled data, ensuring data consistency and trustworthiness before loading it into a MySQL database. 
+## Destiny 2 Weapon Database | Personal Project: 
+Designed a MySQL database cataloging 207 weapons and 147 weapon traits, with structured queries to retrieve weapons for specific in-game activities.
+
+# Job Experience
+### Lowe's Home Improvement |Merchandise Service Associate, Meridian Idaho                                 
+Apr 2024 - Sep 2026
+Summer seasonal work between college semesters, rehired each season.
+Coordinated teams to complete daily objectives and worked independently.
+### Church of Jesus Christ of Latter-day Saints | Volunteer Missionary, Virginia                                     
+Mar 2022 - Apr 2024
+Led teams of 8-12 missionaries as a District Leader covering 9 counties.
+Trained, educated, and mentored new missionaries on how to serve others with respect and kindness.
+Conducted meetings, led interviews, and reported individual and district key performance indicators.
+Developed strong interpersonal communication skills through daily interactions, presentations, and relationship building with individuals from diverse backgrounds. 
+### Walmart Super Center |Online Delivery Associate, Meridian Idaho                                                   
+Jan 2022 - Mar 2022
+Fulfilled customer orders in a fast-paced environment while maintaining high standards of accuracy, efficiency, and customer satisfaction.
+Managed competing priorities and multiple customer orders while consistently meeting productivity expectations and time-sensitive deadlines.
+Utilized digital order-management systems and handheld technology to locate, track, and fulfill customer orders.
+### Sprinkles on Top | Head Manager, Kuna Idaho
+May 2020 - Sep 2021
+Managed inventory, quality inspections, and machine maintenance.
+Trained new employees and new managers, improving overall efficiency.
+
+
+
+
